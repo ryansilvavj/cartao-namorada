@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cartão para minha namorada</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="card" id="card">
+      <div class="card-header">
+        <h1>Para Você ❤️</h1>
+      </div>
+
+      <div class="card-body">
+        <p id="phrase" class="phrase"></p>
+        <div class="author" id="author">— Seu amor</div>
+      </div>
+
+      <div class="card-controls">
+        <button id="prevBtn" class="btn">◀ Anterior</button>
+        <button id="nextBtn" class="btn primary">Próxima ▶</button>
+        <button id="randBtn" class="btn">Surpresa ✨</button>
+      </div>
+
+      <div class="card-add">
+        <input id="newPhraseInput" placeholder="Escreva uma frase sua..." />
+        <input id="newAuthorInput" placeholder="Assinatura (ex: João)" />
+        <button id="addBtn" class="btn">Adicionar</button>
+      </div>
+
+      <div class="card-footer">
+        <button id="printBtn" class="btn">Imprimir / Salvar PDF</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

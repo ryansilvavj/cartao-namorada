@@ -1,0 +1,109 @@
+:root{
+  --bg1: #ffefef;
+  --bg2: #fff0f7;
+  --accent: #ff6b81;
+  --accent2: #ff9472;
+  --text: #3a2b2b;
+}
+
+*{box-sizing:border-box}
+html,body{
+  height:100%;
+  margin:0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+.page{
+  min-height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+.card{
+  width:100%;
+  max-width:720px;
+  background: white;
+  border-radius:18px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+  overflow:hidden;
+  padding:22px;
+  transform-origin:center;
+  border: 6px solid rgba(255,107,129,0.06);
+}
+
+.card-header h1{
+  margin:0;
+  font-size:28px;
+  letter-spacing:0.2px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.card-body{
+  padding:28px 12px;
+  text-align:center;
+  min-height:160px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.phrase{
+  font-size:22px;
+  line-height:1.4;
+  margin:0 0 14px 0;
+  padding:0 12px;
+  font-weight:600;
+  color:#2f1f2f;
+}
+
+.author{
+  font-size:14px;
+  color:#7b5f5f;
+}
+
+.card-controls, .card-add, .card-footer{
+  display:flex;
+  gap:8px;
+  justify-content:center;
+  margin-top:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  border:0;
+  padding:10px 14px;
+  border-radius:10px;
+  background: linear-gradient(180deg,#fff,#fff0);
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.04);
+  cursor:pointer;
+  font-weight:600;
+  transition: transform .08s ease;
+}
+
+.btn:active{transform:scale(.98)}
+.primary{
+  background: linear-gradient(90deg,var(--accent),var(--accent2));
+  color:white;
+  box-shadow: 0 6px 18px rgba(255,107,129,0.22);
+}
+
+#newPhraseInput, #newAuthorInput{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(0,0,0,0.08);
+  width:240px;
+}
+
+@media (max-width:520px){
+  .phrase{font-size:18px}
+  #newPhraseInput{width:100%}
+  .card{padding:16px}
+}
